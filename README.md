@@ -1,5 +1,5 @@
 import os
-import platfor
+import platform
 import shutil
 import time
 from datetime import datetime
